@@ -1,0 +1,16 @@
+#pragma once
+// Wow64Handlers.hpp - by Eren Taha Akkus
+#ifndef NOMINMAX
+#define NOMINMAX
+#endif
+#ifndef WIN32_LEAN_AND_MEAN
+#define WIN32_LEAN_AND_MEAN
+#endif
+#include <windows.h>
+#include <winternl.h>
+#include <string>
+#include <vector>
+namespace SyscallLab { class Menu; }
+namespace SyscallLab::Wow64Handlers {
+    void Dispatch(Menu*, const std::string&, const std::vector<std::string>&);
+}

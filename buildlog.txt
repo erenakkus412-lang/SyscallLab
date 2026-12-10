@@ -1,0 +1,13 @@
+MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+
+  FileHandlers.cpp
+  AlpcHandlers.cpp
+  TransactionHandlers.cpp
+  EnclaveHandlers.cpp
+  Wow64Handlers.cpp
+  PowerHandlers.cpp
+  Timer2Handlers.cpp
+C:\Users\default.LAPTOP-DD44PC1F\Desktop\Indirect Syscall\SyscallLab\src\PowerHandlers.cpp(91,11): warning C4189: 'rl': local variable is initialized but not referenced [C:\Users\default.LAPTOP-DD44PC1F\Desktop\Indirect Syscall\SyscallLab\build\SyscallLab.vcxproj]
+  MenuExtrasFull.cpp
+  Generating Code...
+  SyscallLab.vcxproj -> C:\Users\default.LAPTOP-DD44PC1F\Desktop\Indirect Syscall\SyscallLab\build\Release\SyscallLab.exe
